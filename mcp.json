@@ -1,0 +1,1 @@
+{"mcpServers": {"default": {"command": "python", "args": ["-m", "src.main"]}}}
